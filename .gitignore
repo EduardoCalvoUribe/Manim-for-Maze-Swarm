@@ -6,6 +6,9 @@ tex/
 texts/
 partial_movie_files/
 
+# Source assets (large binary files)
+assets/
+
 # Python
 __pycache__/
 *.py[cod]
